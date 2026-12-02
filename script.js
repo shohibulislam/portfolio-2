@@ -89,3 +89,53 @@ if (textEl) {
   textEl.addEventListener("input", counter);
   counter();
 }
+
+// copy email
+document.addEventListener("DOMContentLoaded", () => {
+  const copyBtn = document.getElementById("copy-email-btn");
+  const copyText = document.getElementById("copy-email-text");
+  const emailEl = document.getElementById("portfolio-email");
+  const copyToast = document.getElementById("copy-toast");
+
+  if (!copyBtn || !emailEl || !copyText) return;
+
+  let resetTimer;
+
+  const triggerCopiedFeedback = () => {
+    clearTimeout(resetTimer);
+
+    copyText.textContent = "Copied!";
+
+    if (copyToast) {
+      copyToast.style.opacity = "1";
+    }
+
+    resetTimer = setTimeout(() => {
+      copyText.textContent = "Copy Email";
+      if (copyToast) {
+        copyToast.style.opacity = "0";
+      }
+    }, 2000);
+  };
+
+  copyBtn.addEventListener("click", async () => {
+    const email = emailEl.textContent.trim();
+
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(email);
+        triggerCopiedFeedback();
+        return;
+      }
+    } catch (_) {
+    }
+
+    const tempInput = document.createElement("input");
+    tempInput.value = email;
+    document.body.appendChild(tempInput);
+    tempInput.select();
+    document.execCommand("copy");
+    document.body.removeChild(tempInput);
+    triggerCopiedFeedback();
+  });
+});
