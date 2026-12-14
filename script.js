@@ -1,5 +1,5 @@
 const yearEl = document.getElementById("year");
-if (yearEl) yearEl.innerText = new Date().getFullYear();
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 const formEl = document.querySelector("#contact form");
 const nameEl = document.getElementById("nameInput");
@@ -11,8 +11,12 @@ const msgCounterEl = document.getElementById("msg-counter");
 
 const showMsg = (text, isError = true) => {
   if (!msgBoxEl) return;
-  msgBoxEl.innerText = text;
+  msgBoxEl.textContent = text;
   msgBoxEl.style.color = isError ? "#f87171" : "#34d399";
+
+  setTimeout(() => {
+    msgBoxEl.textContent = "";
+  }, 4000);
 };
 
 const counter = () => {

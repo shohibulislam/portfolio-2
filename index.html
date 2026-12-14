@@ -88,6 +88,13 @@
         margin-top: 4.5rem;
       }
 
+      .img-link {
+        overflow: hidden;
+      }
+      .card-img-top:hover {
+        transform: scale(1.05);
+      }
+
       @media (min-width: 768px) {
         #home {
           margin-top: 6rem;
@@ -150,7 +157,7 @@
     <section id="home" class="py-5">
       <div class="container">
         <div class="row align-items-center g-4">
-          <div class="col-12 col-md-6 text-center text-md-start">
+          <div class="col-12 col-lg-6 text-center text-lg-start">
             <h1 class="fw-bold mb-3">
               Assalamu Alaikum,<br />I'm Shohibul Islam Siam
             </h1>
@@ -198,7 +205,21 @@
             </div>
           </div>
 
-          <div class="col-12 col-md-6 text-center text-md-end">
+          <div class="col-12 col-lg-6 text-center text-md-end">
+            <img
+              src="imgs/me.png"
+              alt="Shohibul Islam Siam"
+              class="img-fluid"
+              style="
+                max-width: 370px;
+                width: 100%;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 8px solid #141414;
+              "
+            />
+          </div>
+          <!-- <div class="col-12 col-md-6 text-center text-md-end">
             <img
               src="imgs/me.png"
               alt="Shohibul Islam Siam"
@@ -210,7 +231,7 @@
                 box-shadow: 6px 6px 0 #666666;
               "
             />
-          </div>
+          </div> -->
         </div>
       </div>
     </section>
@@ -270,9 +291,9 @@
     <section id="projects" class="py-5">
       <div class="container">
         <h4 class="fw-light mb-4">Projects</h4>
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
           <!-- 1 -->
-          <div class="col-md-6">
+          <div class="col-10 col-md-5 col-lg-4">
             <div
               class="card bg-dark text-white h-100"
               style="
@@ -280,11 +301,18 @@
                 background-color: #141414 !important;
               "
             >
-              <img
-                src="imgs/project_1.png"
-                class="card-img-top"
-                alt="project 1 thumbnail"
-              />
+              <a
+                class="img-link"
+                href="https://shohibul-islam-siam.vercel.app/"
+                target="_blank"
+              >
+                <img
+                  src="imgs/project_1.png"
+                  class="card-img-top"
+                  alt="project 1 thumbnail"
+                  style="transition: all 0.3s ease"
+                />
+              </a>
               <div class="card-body d-flex flex-column justify-content-between">
                 <div
                   class="d-flex justify-content-between align-items-center mb-2"
@@ -298,7 +326,7 @@
                       target="_blank"
                       class="text-white ms-2 text-decoration-none"
                       title="Code"
-                      ><i class="ri-code-line fs-5"></i
+                      ><i class="ri-github-line fs-5"></i
                     ></a>
                     <a
                       href="https://shohibul-islam-siam.vercel.app/"
@@ -315,14 +343,21 @@
                   Tailwind CSS v4. Demonstrates clean UI architecture and modern
                   front-end practices.
                 </p>
-                <div class="d-flex flex-wrap gap-1">
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0">
+                <div class="d-flex flex-wrap gap-2">
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
+                  >
                     HTML
                   </span>
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >Tailwind CSS</span
                   >
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >JavaScript</span
                   >
                 </div>
@@ -331,7 +366,7 @@
           </div>
 
           <!-- 2 -->
-          <div class="col-md-6">
+          <div class="col-10 col-md-5 col-lg-4">
             <div
               class="card bg-dark text-white h-100"
               style="
@@ -339,11 +374,18 @@
                 background-color: #141414 !important;
               "
             >
-              <img
-                src="imgs/project_2.png"
-                class="card-img-top"
-                alt="project 2 thumbnail"
-              />
+              <a
+                class="img-link"
+                href="https://shohibulislam.github.io/store/"
+                target="_blank"
+              >
+                <img
+                  src="imgs/project_2.png"
+                  class="card-img-top"
+                  alt="project 2 thumbnail"
+                  style="transition: all 0.3s ease"
+                />
+              </a>
               <div class="card-body d-flex flex-column justify-content-between">
                 <div
                   class="d-flex justify-content-between align-items-center mb-2"
@@ -355,7 +397,7 @@
                       target="_blank"
                       class="text-white ms-2 text-decoration-none"
                       title="Code"
-                      ><i class="ri-code-line fs-5"></i
+                      ><i class="ri-github-line fs-5"></i
                     ></a>
                     <a
                       href="https://shohibulislam.github.io/store/"
@@ -372,14 +414,21 @@
                   CSS, and vanilla JavaScript using TheCocktailDB API. Also live
                   search filtering, a details modal, and a cart tracker.
                 </p>
-                <div class="d-flex flex-wrap gap-1">
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0">
+                <div class="d-flex flex-wrap gap-2">
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
+                  >
                     HTML
                   </span>
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >Tailwind CSS</span
                   >
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >JavaScript</span
                   >
                 </div>
@@ -388,7 +437,7 @@
           </div>
 
           <!-- 3 -->
-          <div class="col-md-6">
+          <div class="col-10 col-md-5 col-lg-4">
             <div
               class="card bg-dark text-white h-100"
               style="
@@ -396,11 +445,19 @@
                 background-color: #141414 !important;
               "
             >
-              <img
-                src="imgs/project_3.png"
-                class="card-img-top"
-                alt="project 2 thumbnail"
-              />
+              <a
+                class="img-link"
+                href="https://shohibulislam.github.io/tic-tac-toe/"
+                target="_blank"
+              >
+                <img
+                  src="imgs/project_3.png"
+                  class="card-img-top"
+                  alt="project 2 thumbnail"
+                  style="transition: all 0.3s ease"
+                />
+              </a>
+
               <div class="card-body d-flex flex-column justify-content-between">
                 <div
                   class="d-flex justify-content-between align-items-center mb-2"
@@ -412,7 +469,7 @@
                       target="_blank"
                       class="text-white ms-2 text-decoration-none"
                       title="Code"
-                      ><i class="ri-code-line fs-5"></i
+                      ><i class="ri-github-line fs-5"></i
                     ></a>
                     <a
                       href="https://shohibulislam.github.io/tic-tac-toe/"
@@ -429,14 +486,21 @@
                   tracking, win/tie detection with visual highlights, and game
                   resets management.
                 </p>
-                <div class="d-flex flex-wrap gap-1">
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0">
+                <div class="d-flex flex-wrap gap-2">
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
+                  >
                     HTML
                   </span>
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >Tailwind CSS</span
                   >
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >JavaScript</span
                   >
                 </div>
@@ -445,7 +509,7 @@
           </div>
 
           <!-- 4 -->
-          <div class="col-md-6">
+          <div class="col-10 col-md-5 col-lg-4">
             <div
               class="card bg-dark text-white h-100"
               style="
@@ -453,11 +517,19 @@
                 background-color: #141414 !important;
               "
             >
-              <img
-                src="imgs/project_4.png"
-                class="card-img-top"
-                alt="project 3 thumbnail"
-              />
+              <a
+                class="img-link"
+                href="https://shohibulislam.github.io/rock-paper-scissors/"
+                target="_blank"
+              >
+                <img
+                  src="imgs/project_4.png"
+                  class="card-img-top"
+                  alt="project 3 thumbnail"
+                  style="transition: all 0.3s ease"
+                />
+              </a>
+
               <div class="card-body d-flex flex-column justify-content-between">
                 <div
                   class="d-flex justify-content-between align-items-center mb-2"
@@ -469,7 +541,7 @@
                       target="_blank"
                       class="text-white ms-2 text-decoration-none"
                       title="Code"
-                      ><i class="ri-code-line fs-5"></i
+                      ><i class="ri-github-line fs-5"></i
                     ></a>
                     <a
                       href="https://shohibulislam.github.io/rock-paper-scissors/"
@@ -486,14 +558,93 @@
                   states, a randomized computer opponent, and real-time game
                   outcome tracking via a clean scoreboard interface.
                 </p>
-                <div class="d-flex flex-wrap gap-1">
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0">
+                <div class="d-flex flex-wrap gap-2">
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
+                  >
                     HTML
                   </span>
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >Tailwind CSS</span
                   >
-                  <span class="badge px-3 py-2 fs-6 fw-light mt-2 mt-md-0"
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
+                    >JavaScript</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="col-10 col-md-5 col-lg-4">
+            <div
+              class="card bg-dark text-white h-100"
+              style="
+                border: 1px solid #2c2c2c;
+                background-color: #141414 !important;
+              "
+            >
+              <a
+                class="img-link"
+                href="https://shohibulislam.github.io/to-do-list/"
+                target="_blank"
+              >
+                <img
+                  src="imgs/project_5.png"
+                  class="card-img-top"
+                  alt="project 5 thumbnail"
+                  style="transition: all 0.3s ease"
+                />
+              </a>
+
+              <div class="card-body d-flex flex-column justify-content-between">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h5 class="card-title mb-0 fw-light">Multi-List Todo</h5>
+                  <div>
+                    <a
+                      href="https://github.com/shohibulislam/to-do-list"
+                      target="_blank"
+                      class="text-white ms-2 text-decoration-none"
+                      title="Code"
+                      ><i class="ri-github-line fs-5"></i
+                    ></a>
+                    <a
+                      href="https://shohibulislam.github.io/to-do-list/"
+                      target="_blank"
+                      class="text-white ms-2 text-decoration-none"
+                      title="Live Preview"
+                    >
+                      <i class="ri-external-link-fill fs-5"></i>
+                    </a>
+                  </div>
+                </div>
+                <p class="card-text mt-2 text-secondary">
+                  Responsive multi-list task tracker built with HTML, Tailwind
+                  CSS, and vanilla JS featuring live completion counters, input
+                  validation, and status filtering.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
+                  >
+                    HTML
+                  </span>
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
+                    >Tailwind CSS</span
+                  >
+                  <span
+                    class="badge bg-transparent p-2 fs-6 fw-light mt-2 mt-md-0"
+                    style="border: 1px solid #2c2c2c"
                     >JavaScript</span
                   >
                 </div>
